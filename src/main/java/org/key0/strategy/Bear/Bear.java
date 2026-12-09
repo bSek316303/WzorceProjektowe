@@ -1,4 +1,4 @@
-package org.key0.strategy;
+package org.key0.strategy.Bear;
 
 public class Bear {
     public boolean hunt(HuntStrategy strategy){
