@@ -16,7 +16,6 @@ public class JavaToTxtAdapter implements TextDocument {
         // Adapter tłumaczy wywołanie getPlainText() na wywołanie Fasady
         String rawCode = fileFacade.readText(javaFile.getJavaFilePath());
 
-        // Opcjonalnie: możesz tu dodać prostą transformację, np. nagłówek .txt
         return "=== EKSPORT DO TXT ===\n" + rawCode;
     }
 }

@@ -1,8 +1,8 @@
 package org.key0.FacadeAdapterObservator;
 
 public class JavaToTxtExportObserver implements SaveListener {
-    private final TextDocument sourceDocument; // Tu wpinamy nasz Adapter!
-    private final FileFacade fileFacade;     // Tu wpinamy naszą Fasadę!
+    private final TextDocument sourceDocument;
+    private final FileFacade fileFacade;
     private final String outputTxtPath;
 
     public JavaToTxtExportObserver(TextDocument sourceDocument, FileFacade fileFacade, String outputTxtPath) {
